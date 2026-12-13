@@ -30,6 +30,8 @@ Video The Journey of Mariner 10: https://youtu.be/lOKnr1tp4TQ
 
 Video The Journey of Giotto: https://www.youtube.com/watch?v=45rrlIs2UxU
 
+Video The Journey of Artemis II: https://www.youtube.com/watch?v=ALScxgJ64ek
+
 Required ephemeris files:\
 DE405EphemerisFiles (directory containing DE405 ephemeris data as text files)\
 EphemerisFiles (directory containing .txt files)\
