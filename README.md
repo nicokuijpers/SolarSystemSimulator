@@ -28,9 +28,11 @@ Video The Journey of Rosetta: https://youtu.be/oY79OQmN518
 
 Video The Journey of Mariner 10: https://youtu.be/lOKnr1tp4TQ
 
-Video The Journey of Giotto: https://www.youtube.com/watch?v=45rrlIs2UxU
+Video The Journey of Giotto: https://youtu.be/45rrlIs2UxU
 
-Video The Journey of Artemis II: https://www.youtube.com/watch?v=ALScxgJ64ek
+Video The Journey of Artemis II: https://youtu.be/ALScxgJ64ek
+
+Video The Journeys of Voyager 1 & 2 in 4K: https://youtu.be/anMo-iPcHv0
 
 Required ephemeris files:\
 DE405EphemerisFiles (directory containing DE405 ephemeris data as text files)\
